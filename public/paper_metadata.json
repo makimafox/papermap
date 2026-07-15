@@ -1,0 +1,247 @@
+[
+    {
+        "Title": "Effective harnesses for long-running agents",
+        "description": "Anthropic engineers describe solutions for keeping coding agents productive across multiple context windows, using a two-agent approach: an initializer that establishes project structure and a coding agent that makes incremental progress while documenting changes, addressing failure modes with feature lists, version control practices, and browser automation testing.",
+        "link": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+        "source": "blog",
+        "authors": [
+            { "name": "Justin Young", "affiliation": "Anthropic", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2025-11-26",
+        "keywords": ["agent harnesses", "long-running agents", "context windows", "coding agents", "version control"]
+    },
+    {
+        "Title": "Harness design for long-running application development",
+        "description": "Describes a multi-agent architecture inspired by generative adversarial networks that separates code generation from evaluation to improve AI-assisted software development, using specialized planning, building, and QA agents to overcome models' tendency to self-evaluate leniently over multi-hour autonomous coding sessions.",
+        "link": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+        "source": "blog",
+        "authors": [
+            { "name": "Prithvi Rajasekaran", "affiliation": "Anthropic", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2026-03-24",
+        "keywords": ["agent harnesses", "multi-agent architecture", "code generation", "autonomous coding", "evaluation"]
+    },
+    {
+        "Title": "Introducing Contextual Retrieval",
+        "description": "Anthropic introduces Contextual Retrieval, combining Contextual Embeddings and Contextual BM25 by prepending explanatory context to text chunks before processing, reducing retrieval failures by 49% (and 67% with reranking) for more accurate retrieval-augmented generation systems.",
+        "link": "https://www.anthropic.com/engineering/contextual-retrieval",
+        "source": "blog",
+        "authors": [
+            { "name": "Daniel Ford", "affiliation": "Anthropic", "email": "N/A" }
+        ],
+        "categories": ["rag", "research"],
+        "publication_date": "2024-09-19",
+        "keywords": ["contextual retrieval", "retrieval-augmented generation", "embeddings", "BM25", "reranking"]
+    },
+    {
+        "Title": "How we built our multi-agent research system",
+        "description": "Anthropic describes engineering a multi-agent research system where a lead Claude agent coordinates specialized subagents that search for information in parallel, outperforming single-agent systems by 90.2% on complex research tasks, with lessons on prompt engineering, tool design, evaluation, and production reliability.",
+        "link": "https://www.anthropic.com/engineering/multi-agent-research-system",
+        "source": "blog",
+        "authors": [
+            { "name": "Jeremy Hadfield", "affiliation": "Anthropic", "email": "N/A" },
+            { "name": "Barry Zhang", "affiliation": "Anthropic", "email": "N/A" },
+            { "name": "Kenneth Lien", "affiliation": "Anthropic", "email": "N/A" },
+            { "name": "Florian Scholz", "affiliation": "Anthropic", "email": "N/A" },
+            { "name": "Jeremy Fox", "affiliation": "Anthropic", "email": "N/A" },
+            { "name": "Daniel Ford", "affiliation": "Anthropic", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2025-06-13",
+        "keywords": ["multi-agent systems", "research agents", "orchestration", "prompt engineering", "production reliability"]
+    },
+    {
+        "Title": "Recursive Models for Long-Horizon Reasoning",
+        "description": "Proposes recursive models, which recursively invoke themselves to solve subtasks in isolated contexts, as a way to overcome the bounded-context barrier to long-horizon reasoning in language models, with theoretical guarantees and empirical validation on recursive SAT solving and Go traces.",
+        "link": "https://arxiv.org/abs/2603.02112",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Chenxiao Yang", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Nathan Srebro", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Zhiyuan Li", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["research", "context-engineering"],
+        "publication_date": "2026-03-02",
+        "keywords": ["long-horizon reasoning", "recursive models", "context length", "reasoning decomposition", "language models"]
+    },
+    {
+        "Title": "Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?",
+        "description": "An independent evaluation of Sakana's AI Scientist finds significant limitations behind its autonomous-research claims: poor novelty assessment in literature reviews, a 42% experiment failure rate from coding errors, minimal code modifications, and sparsely cited manuscripts resembling rushed undergraduate papers, though the system still produces complete papers for $6-15 in under four hours.",
+        "link": "https://arxiv.org/abs/2502.14297",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Joeran Beel", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Min-Yen Kan", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Moritz Baumgart", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2025-02-20",
+        "keywords": ["AI scientist", "automated research", "research automation", "evaluation", "scientific discovery"]
+    },
+    {
+        "Title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+        "description": "Introduces the first comprehensive framework for fully automatic scientific discovery, enabling LLMs to independently generate ideas, implement code, run experiments, write papers, and perform simulated peer review; testing across three ML domains produced papers for under $15 each, with an automated reviewer reaching near-human evaluation performance.",
+        "link": "https://arxiv.org/abs/2408.06292",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Chris Lu", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Cong Lu", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Robert Tjarko Lange", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Jakob Foerster", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Jeff Clune", "affiliation": "N/A", "email": "N/A" },
+            { "name": "David Ha", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2024-08-12",
+        "keywords": ["AI scientist", "automated research", "scientific discovery", "automated peer review", "LLM agents"]
+    },
+    {
+        "Title": "Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery",
+        "description": "A position paper arguing that current AI scientist agents function as collaborators rather than autonomous discoverers, identifying obstacles including the McNamara fallacy in problem selection, LLM training corpora that omit tacit lab knowledge, preference optimization that compresses output diversity, and benchmarks lacking physical-experiment feedback; proposes scientific simulations as verifiers and persistent world models as remedies.",
+        "link": "https://arxiv.org/abs/2605.08956",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Harshit Bisht", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Vinay Kumar", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Kevin Maik Jablonka", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Mausam", "affiliation": "N/A", "email": "N/A" },
+            { "name": "N. M. Anoop Krishnan", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2026-05-09",
+        "keywords": ["AI scientist", "autonomous discovery", "scientific benchmarks", "world models", "position paper"]
+    },
+    {
+        "Title": "AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation",
+        "description": "Presents a decentralized multi-agent system where agents self-organize into teams around promising hypotheses, critique proposals before spending experimental compute, and share successes to cut redundant work; achieves a 74.4% mean leaderboard percentile on BioML-Bench, 1.9x faster convergence on language model optimization, and improved protein fitness prediction across the ProteinGym benchmark suite.",
+        "link": "https://arxiv.org/abs/2605.28655",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Shanghua Gao", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Ada Fang", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Marinka Zitnik", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2026-05-27",
+        "keywords": ["multi-agent systems", "self-organizing agents", "scientific experimentation", "hypothesis generation", "protein design"]
+    },
+    {
+        "Title": "ChemToolAgent: The Impact of Tools on Language Agents for Chemistry Problem Solving",
+        "description": "Evaluates how tool augmentation affects LLM-based chemistry problem solving and finds the resulting ChemToolAgent does not consistently outperform its base LLMs without tools; expert analysis shows specialized chemistry tasks benefit from targeted tools, while general chemistry questions depend more on the model's own reasoning and chemical knowledge than on tool access.",
+        "link": "https://arxiv.org/abs/2411.07228",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Botao Yu", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Frazier N. Baker", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Ziru Chen", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Garrett Herb", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Boyu Gou", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Daniel Adu-Ampratwum", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Xia Ning", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Huan Sun", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2024-11-11",
+        "keywords": ["chemistry agents", "tool augmentation", "LLM agents", "tool use", "scientific reasoning"]
+    },
+    {
+        "Title": "ChemCrow: Augmenting large-language models with chemistry tools",
+        "description": "Introduces ChemCrow, an LLM-based chemistry agent integrating 18 expert-designed tools that augments LLM performance in chemistry and enables new capabilities, successfully planning compound syntheses and guiding discovery of a novel chromophore, while showing that GPT-4-as-evaluator cannot reliably distinguish wrong GPT-4 completions from ChemCrow's outputs.",
+        "link": "https://arxiv.org/abs/2304.05376",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Andres M Bran", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Sam Cox", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Oliver Schilter", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Carlo Baldassari", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Andrew D White", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Philippe Schwaller", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2023-04-11",
+        "keywords": ["chemistry agents", "tool use", "LLM agents", "chemical synthesis", "evaluation"]
+    },
+    {
+        "Title": "Discovering Crystal Structure Prediction Algorithms with an AI Co-Scientist",
+        "description": "Presents HACO, a human-AI collaborative system for discovering scientific algorithms, applied to generating crystal structures from chemical compositions; identifies MaskGIT as a promising vision framework for the task and develops the Masked Generative Crystal Transformer (MaskGXT) with crystallographic symmetry tokens and coordinate refinement, achieving superior benchmark performance.",
+        "link": "https://arxiv.org/abs/2606.22866",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Kiyoung Seong", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Nayoung Kim", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Sungsoo Ahn", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2026-06-22",
+        "keywords": ["AI co-scientist", "crystal structure prediction", "algorithm discovery", "generative models", "materials science"]
+    },
+    {
+        "Title": "Experiments in Agentic AI for Science",
+        "description": "Presents two agentic AI frameworks for scientific work: DeepTS/DeepCollector, which automates large-scale curation and deduplication of time-series datasets, and DeepScribe, which converts dense physics lectures into structured scientific reports; both use a hybrid Local Body, Remote Brain architecture with Python orchestrators and LLM cloud backends to address context and reasoning limitations.",
+        "link": "https://arxiv.org/abs/2605.26305",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Judy Fox", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Geoffrey Fox", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "research"],
+        "publication_date": "2026-05-25",
+        "keywords": ["agentic AI", "scientific workflows", "data curation", "physics", "orchestration"]
+    },
+    {
+        "Title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+        "description": "Conducts a systematic comparison of RAG and GraphRAG under a unified evaluation protocol that standardizes data preprocessing, retrieval configurations, and generation settings, revealing distinct strengths of each paradigm across tasks, exploring combined strategies, and analyzing efficiency trade-offs and failure patterns.",
+        "link": "https://arxiv.org/abs/2502.11371",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Haoyu Han", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Li Ma", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Yu Wang", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Harry Shomer", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Yongjia Lei", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Zhisheng Qi", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Kai Guo", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Zhigang Hua", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Bo Long", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Hui Liu", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Charu C. Aggarwal", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Jiliang Tang", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["rag", "research"],
+        "publication_date": "2025-02-17",
+        "keywords": ["RAG", "GraphRAG", "retrieval-augmented generation", "evaluation protocol", "graph retrieval"]
+    },
+    {
+        "Title": "Is GraphRAG Needed? From Basic RAG to Graph-/Agentic Solutions with Context Optimization",
+        "description": "Compares RAG approaches across nine standardized scenarios over semi-structured knowledge bases, from simple document retrieval to hybrid text-graph retrieval and agentic planning, introducing a context engineering method that cuts token usage 19%-53% for GraphRAG and Agentic RAG while finding that expanded retrieval does not proportionally improve generation quality.",
+        "link": "https://arxiv.org/abs/2606.25656",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Long Chen", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Ryan Razkenari", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Yuxuan Zhou", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Yuan Tian", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Rahul Ghosh", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Venkatesh Pappakrishnan", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Disha Ahuja", "affiliation": "N/A", "email": "N/A" },
+            { "name": "Vidya Sagar Ravipati", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["rag", "context-engineering"],
+        "publication_date": "2026-06-24",
+        "keywords": ["GraphRAG", "agentic RAG", "context optimization", "token efficiency", "retrieval evaluation"]
+    },
+    {
+        "Title": "AI Agents Need Memory Control Over More Context",
+        "description": "Addresses loss of constraint focus, error accumulation, and memory-induced drift in long multi-turn agent workflows by proposing the Agent Cognitive Compressor (ACC), which replaces transcript storage with a bounded internal state updated online each turn and separates temporary artifact retrieval from permanent memory commitment; testing across IT operations, cybersecurity, and healthcare shows reduced hallucination and drift versus conventional memory approaches.",
+        "link": "https://arxiv.org/abs/2601.11653",
+        "source": "arxiv",
+        "authors": [
+            { "name": "Fouad Bousetouane", "affiliation": "N/A", "email": "N/A" }
+        ],
+        "categories": ["agentic", "context-engineering"],
+        "publication_date": "2026-01-15",
+        "keywords": ["agent memory", "context management", "memory compression", "long-horizon agents", "drift mitigation"]
+    }
+]
